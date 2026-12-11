@@ -6,7 +6,7 @@ ORFS_FLOW ?= $(HOME)/OpenROAD-flow-scripts/flow
 OPENROAD = /home/asic/OpenROAD-flow-scripts/tools/install/OpenROAD/bin/openroad
 
 # Diretorio raiz do projeto
-PROJECT_DIR = /home/asic/ENGG56/Exemplo
+PROJECT_DIR = /home/asic/ENGG56/Trabalho
 
 # Configuracao do projeto
 CONFIG = $(PROJECT_DIR)/config.mk

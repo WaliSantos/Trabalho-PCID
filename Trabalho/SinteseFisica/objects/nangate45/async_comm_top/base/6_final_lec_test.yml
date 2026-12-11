@@ -1,0 +1,7 @@
+format: verilog
+input_paths:
+  - /home/asic/ENGG56/Trabalho/SinteseFisica/results/nangate45/async_comm_top/base/1_synth_lec.v
+  - /home/asic/ENGG56/Trabalho/SinteseFisica/results/nangate45/async_comm_top/base/6_final_lec.v
+liberty_files:
+ - /home/asic/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+log_file: /home/asic/ENGG56/Trabalho/SinteseFisica/logs/nangate45/async_comm_top/base/6_final_lec_check.log

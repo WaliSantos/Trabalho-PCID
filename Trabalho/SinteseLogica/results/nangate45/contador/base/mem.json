@@ -1,0 +1,130 @@
+{
+  "creator": "Yosys 0.68+ (git sha1 a5af9d690, Release, GNU /usr/bin/c++ 13.3.0) [github.com/The-OpenROAD-Project/yosys at HEAD]",
+  "modules": {
+    "contador": {
+      "attributes": {
+        "hdlname": "contador",
+        "top": "00000000000000000000000000000001",
+        "src": "/home/asic/ENGG56/Exemplo/SystemVerilog/contador.sv:1.1-10.10"
+      },
+      "ports": {
+        "clk": {
+          "direction": "input",
+          "bits": [ 2 ]
+        },
+        "rst": {
+          "direction": "input",
+          "bits": [ 3 ]
+        },
+        "q": {
+          "direction": "output",
+          "bits": [ 4, 5, 6, 7 ]
+        }
+      },
+      "cells": {
+        "$auto$alumacc.cc:548:replace_alu$1045": {
+          "hide_name": 1,
+          "type": "$alu",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "src": "/home/asic/ENGG56/Exemplo/SystemVerilog/contador.sv:8.23-8.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "BI": "input",
+            "CI": "input",
+            "CO": "output",
+            "X": "output",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "1" ],
+            "B": [ 4, 5, 6, 7 ],
+            "BI": [ "0" ],
+            "CI": [ "0" ],
+            "CO": [ 8, 9, 10, 11 ],
+            "X": [ 12, 13, 14, 15 ],
+            "Y": [ 16, 17, 18, 19 ]
+          }
+        },
+        "$procdff$1044": {
+          "hide_name": 1,
+          "type": "$adff",
+          "parameters": {
+            "ARST_POLARITY": "1",
+            "ARST_VALUE": "0000",
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "always_ff": "00000000000000000000000000000001",
+            "src": "/home/asic/ENGG56/Exemplo/SystemVerilog/contador.sv:6.5-9.8"
+          },
+          "port_directions": {
+            "ARST": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "ARST": [ 3 ],
+            "CLK": [ 2 ],
+            "D": [ 16, 17, 18, 19 ],
+            "Q": [ 4, 5, 6, 7 ]
+          }
+        }
+      },
+      "netnames": {
+        "$0\\q[3:0]": {
+          "hide_name": 1,
+          "bits": [ 16, 17, 18, 19 ],
+          "attributes": {
+            "src": "/home/asic/ENGG56/Exemplo/SystemVerilog/contador.sv:6.5-9.8"
+          }
+        },
+        "$auto$alumacc.cc:564:replace_alu$1046": {
+          "hide_name": 1,
+          "bits": [ 12, 13, 14, 15 ],
+          "attributes": {
+            "unused_bits": "0 1 2 3"
+          }
+        },
+        "$auto$alumacc.cc:565:replace_alu$1047": {
+          "hide_name": 1,
+          "bits": [ 8, 9, 10, 11 ],
+          "attributes": {
+            "unused_bits": "0 1 2 3"
+          }
+        },
+        "clk": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "/home/asic/ENGG56/Exemplo/SystemVerilog/contador.sv:2.24-2.27"
+          }
+        },
+        "q": {
+          "hide_name": 0,
+          "bits": [ 4, 5, 6, 7 ],
+          "attributes": {
+            "src": "/home/asic/ENGG56/Exemplo/SystemVerilog/contador.sv:4.24-4.25"
+          }
+        },
+        "rst": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "/home/asic/ENGG56/Exemplo/SystemVerilog/contador.sv:3.24-3.27"
+          }
+        }
+      }
+    }
+  }
+}

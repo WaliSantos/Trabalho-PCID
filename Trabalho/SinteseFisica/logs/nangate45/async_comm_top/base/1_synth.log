@@ -1,0 +1,21 @@
+OpenROAD 26Q4-518-gbc739caf43 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 4 thread(s).
+read_liberty /home/asic/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+[INFO ODB-0227] LEF file: /home/asic/OpenROAD-flow-scripts/flow/platforms/nangate45/lef/NangateOpenCellLibrary.tech.lef, created 22 layers, 27 vias
+[INFO ODB-0227] LEF file: /home/asic/OpenROAD-flow-scripts/flow/platforms/nangate45/lef/NangateOpenCellLibrary.macro.mod.lef, created 135 library cells
+link_design async_comm_top
+read_sdc /home/asic/ENGG56/Trabalho/SinteseFisica/results/nangate45/async_comm_top/base/1_2_yosys.sdc
+source /home/asic/OpenROAD-flow-scripts/flow/platforms/nangate45/setRC.tcl
+eliminate_dead_logic
+Removed 0 unused instances and 0 unused nets.
+Design area 4482 um^2 100% utilization.
+write_db /home/asic/ENGG56/Trabalho/SinteseFisica/results/nangate45/async_comm_top/base/1_synth.odb
+write_sdc -no_timestamp /home/asic/ENGG56/Trabalho/SinteseFisica/results/nangate45/async_comm_top/base/1_synth.sdc
+Elapsed time: 0:03.44[h:]min:sec. CPU time: user 3.13 sys 0.22 (97%). Peak memory: 103060KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+1_synth                .odb          3        3     0.97      100 ee79d588e6
+1_synth                .sdc                                       9a2e8486f3

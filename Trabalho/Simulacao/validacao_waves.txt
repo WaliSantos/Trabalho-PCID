@@ -1,0 +1,9 @@
+# Analisando as waves:
+
+- Validação 1 (0ns a 120ns): O pulso de reset ocorre e é varificado a zeragem imediata de todos so sinais de saída sincronizada do reset. IN_READY é o único sinal que começa em 1, logo no primeiro estado.
+- Validação 2 (130ns a 450ns):Mostra as primeiras capturas (DATA_IN com 1000, 1111, etc.). Observe entre 260 ns e 310 ns (e novamente em 500 ns–550 ns) o momento em que IN_VALID vai a 0 e o Sender pausa a captura sem perder dados.
+- Validação 3 (600ns a 780ns): Em ~680 ns, ocorre a captura da 16ª palavra (1FFF), IN_READY cai para 0, o Sender entra no estado 3 e dispara o primeiro req colocando 1000 em data_bus
+- Validação 4 (820ns a 1040ns): É possível visualizar um Ciclo Completo de Handshake (4 Fases). Observa-se também 2 ciclos de atraso entre req e req_sync e entre ack e ack_sync. Além da queda de ack e req antes de data_bus capturar a próxima palavra.
+- Validação 5 (3320ns a 350ns): Mostra a transferência da 16ª palavra (1FFF) em data_bus. Por volta de 3400 ns, após o último ack, RX_DONE sobe e logo em seguida OUT_VALID sobe apresentando 1000 em DATA_OUT
+- Validação 6 (3450ns a 3800ns):Evidencia a leitura sequencial na saída e a pausa forçada em ~3670 ns–3720 ns (quando OUT_READY cai para 0), comprovando que DATA_OUT e OUT_VALID permanecem congelados.
+- Validação 7 (4380ns a 4600ns): Em ~4450 ns, após a leitura da 16ª palavra (1FFF), OUT_VALID cai para 0 e OUT_DONE sobe para 1. Logo depois (4480 ns–4530 ns), o segundo pulso de RESET reinicia todo o circuito (RX_DONE e OUT_DONE voltam a 0).

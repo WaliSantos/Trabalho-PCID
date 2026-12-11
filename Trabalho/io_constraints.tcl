@@ -1,13 +1,8 @@
-# Restricoes de posicionamento dos pinos de entrada
-# Entradas: clk e rst
+# Entradas do dominio CLK_A na borda esquerda
+set_io_pin_constraint -pin_names {CLK_A RESET IN_VALID DATA_IN[*]} -region left:*
 
-set_io_pin_constraint \
-    -direction input \
-    -region bottom:*
+# Saidas do dominio CLK_A na borda inferior
+set_io_pin_constraint -pin_names {IN_READY} -region bottom:*
 
-# Restricoes de posicionamento dos pinos de saida
-# Saida: q[3:0]
-
-set_io_pin_constraint \
-    -direction output \
-    -region right:*
+# Entradas e saidas do dominio CLK_B na borda direita
+set_io_pin_constraint -pin_names {CLK_B OUT_READY OUT_VALID RX_DONE OUT_DONE DATA_OUT[*]} -region right:*
